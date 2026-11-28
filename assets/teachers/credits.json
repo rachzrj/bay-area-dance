@@ -1,0 +1,253 @@
+{
+  "note": "Teacher photos downloaded Nov 4, 2026 from each studio's own website (SADC /our-team, ODC /instructors/<name>, Young Reach homepage schedule, City Dance /instructors class flyers). Cropped to 128px squares. Shown only next to that teacher's classes; all photos belong to their owners. Remove on request.",
+  "photos": [
+    {
+      "file": "yr-jacky.jpg",
+      "teacher": "Jacky",
+      "studio": "yr",
+      "sourcePage": "https://www.yr.dance",
+      "sourceUrl": "https://images.squarespace-cdn.com/content/68e063a4c054c230994686e0/b9793bef-dfc5-4f35-8c95-08ae63681f05/005-Jacky.jpg",
+      "note": "Teacher photo from the schedule data on the studio's homepage."
+    },
+    {
+      "file": "yr-selina.jpg",
+      "teacher": "Selina",
+      "studio": "yr",
+      "sourcePage": "https://www.yr.dance",
+      "sourceUrl": "https://images.squarespace-cdn.com/content/68e063a4c054c230994686e0/c6ae9902-91bf-43d2-bc23-0750bf5fee0e/005-Selina.jpg",
+      "note": "Teacher photo from the schedule data on the studio's homepage."
+    },
+    {
+      "file": "yr-charles.jpg",
+      "teacher": "Charles",
+      "studio": "yr",
+      "sourcePage": "https://www.yr.dance",
+      "sourceUrl": "https://images.squarespace-cdn.com/content/68e063a4c054c230994686e0/9af85cec-55a8-4b6c-87e1-954f3470d04a/003-Charles+Lee.jpg",
+      "note": "Teacher photo from the schedule data on the studio's homepage."
+    },
+    {
+      "file": "yr-junlin.jpg",
+      "teacher": "Junlin",
+      "studio": "yr",
+      "sourcePage": "https://www.yr.dance",
+      "sourceUrl": "https://images.squarespace-cdn.com/content/68e063a4c054c230994686e0/5cade4af-8967-4ba1-841b-ffd750df9fc7/006-Junlin.jpg",
+      "note": "Teacher photo from the schedule data on the studio's homepage."
+    },
+    {
+      "file": "yr-shalena.jpg",
+      "teacher": "Shalena",
+      "studio": "yr",
+      "sourcePage": "https://www.yr.dance",
+      "sourceUrl": "https://images.squarespace-cdn.com/content/68e063a4c054c230994686e0/fd8b2965-4fbb-4ed0-bc42-00d572103037/006-Shalena+Lyn.jpg",
+      "note": "Teacher photo from the schedule data on the studio's homepage."
+    },
+    {
+      "file": "yr-stella.jpg",
+      "teacher": "Stella",
+      "studio": "yr",
+      "sourcePage": "https://www.yr.dance",
+      "sourceUrl": "https://images.squarespace-cdn.com/content/68e063a4c054c230994686e0/0cb218f5-d9fa-46d7-aac4-f16c1631c887/010-Stella.jpg",
+      "note": "Teacher photo from the schedule data on the studio's homepage."
+    },
+    {
+      "file": "yr-snow.jpg",
+      "teacher": "Snow",
+      "studio": "yr",
+      "sourcePage": "https://www.yr.dance",
+      "sourceUrl": "https://images.squarespace-cdn.com/content/68e063a4c054c230994686e0/fbe44a80-0e46-45e3-a2c2-f161d6f4d427/009-Snow.jpg",
+      "note": "Teacher photo from the schedule data on the studio's homepage."
+    },
+    {
+      "file": "yr-ivy.jpg",
+      "teacher": "Ivy",
+      "studio": "yr",
+      "sourcePage": "https://www.yr.dance",
+      "sourceUrl": "https://images.squarespace-cdn.com/content/68e063a4c054c230994686e0/bf099688-c268-42ac-91c0-cc12961962f4/003-Ivy.jpg",
+      "note": "Teacher photo from the schedule data on the studio's homepage."
+    },
+    {
+      "file": "yr-angela.jpg",
+      "teacher": "Angela",
+      "studio": "yr",
+      "sourcePage": "https://www.yr.dance",
+      "sourceUrl": "https://images.squarespace-cdn.com/content/68e063a4c054c230994686e0/4c3c9894-d03e-473e-ba06-264101575825/001-Angela.jpg",
+      "note": "Teacher photo from the schedule data on the studio's homepage."
+    },
+    {
+      "file": "yr-xinrong.jpg",
+      "teacher": "Xinrong",
+      "studio": "yr",
+      "sourcePage": "https://www.yr.dance",
+      "sourceUrl": "https://images.squarespace-cdn.com/content/68e063a4c054c230994686e0/852d13c4-bd57-4580-81d0-bb6a1e8d0e59/013-Xinrong.jpg",
+      "note": "Teacher photo from the schedule data on the studio's homepage."
+    },
+    {
+      "file": "yr-swilor.jpg",
+      "teacher": "Swilor",
+      "studio": "yr",
+      "sourcePage": "https://www.yr.dance",
+      "sourceUrl": "https://images.squarespace-cdn.com/content/68e063a4c054c230994686e0/cdd1f8f3-bc22-444c-9ad6-05bfd4b57a78/012-Swilor.jpg",
+      "note": "Teacher photo from the schedule data on the studio's homepage."
+    },
+    {
+      "file": "yr-angelika.jpg",
+      "teacher": "Angelika",
+      "studio": "yr",
+      "sourcePage": "https://www.yr.dance",
+      "sourceUrl": "https://images.squarespace-cdn.com/content/68e063a4c054c230994686e0/270165bf-a69f-488b-8c40-b18ba13222ea/002-Angelika.jpg",
+      "note": "Teacher photo from the schedule data on the studio's homepage."
+    },
+    {
+      "file": "yr-katrina.jpg",
+      "teacher": "Katrina",
+      "studio": "yr",
+      "sourcePage": "https://www.yr.dance",
+      "sourceUrl": "https://images.squarespace-cdn.com/content/68e063a4c054c230994686e0/61e9a8d9-f0ca-4a73-b688-3918e615466b/004-Katrina.jpg",
+      "note": "Teacher photo from the schedule data on the studio's homepage."
+    },
+    {
+      "file": "yr-flora.jpg",
+      "teacher": "Flora",
+      "studio": "yr",
+      "sourcePage": "https://www.yr.dance",
+      "sourceUrl": "https://images.squarespace-cdn.com/content/68e063a4c054c230994686e0/8b6759c2-27c5-4c0c-82eb-980cb949b5f9/002-Flora.jpg",
+      "note": "Teacher photo from the schedule data on the studio's homepage."
+    },
+    {
+      "file": "yr-sixto.jpg",
+      "teacher": "Sixto",
+      "studio": "yr",
+      "sourcePage": "https://www.yr.dance",
+      "sourceUrl": "https://images.squarespace-cdn.com/content/68e063a4c054c230994686e0/ed420406-5041-4ec9-9f3a-83b80f710327/007-Sixto.jpg",
+      "note": "Teacher photo from the schedule data on the studio's homepage."
+    },
+    {
+      "file": "yr-pavel.jpg",
+      "teacher": "Pavel",
+      "studio": "yr",
+      "sourcePage": "https://www.yr.dance",
+      "sourceUrl": "https://images.squarespace-cdn.com/content/68e063a4c054c230994686e0/0b1232c1-757b-4d55-96a5-541f36b43b2e/008-Pavel.jpg",
+      "note": "Teacher photo from the schedule data on the studio's homepage."
+    },
+    {
+      "file": "cds-patty.jpg",
+      "teacher": "Patty",
+      "studio": "cds",
+      "sourcePage": "https://citydancesf.com/instructors",
+      "sourceUrl": "https://images.squarespace-cdn.com/content/v1/5738b9abab48de6e3b53189b/bb5661a2-46f0-4f73-a7b2-1c43b562ab17/PATTY+DERRICK+FOR+2026+HIP+HOP.jpg",
+      "note": "Cropped from the studio's class flyer for this teacher."
+    },
+    {
+      "file": "cds-loretta.jpg",
+      "teacher": "Loretta",
+      "studio": "cds",
+      "sourcePage": "https://citydancesf.com/instructors",
+      "sourceUrl": "https://images.squarespace-cdn.com/content/v1/5738b9abab48de6e3b53189b/8e5e2a14-f93e-4f93-bf8a-fbc08dae42c2/LORETTA+NEW+FLYER+2025.jpg",
+      "note": "Cropped from the studio's class flyer for this teacher."
+    },
+    {
+      "file": "cds-colin.jpg",
+      "teacher": "Colin",
+      "studio": "cds",
+      "sourcePage": "https://citydancesf.com/instructors",
+      "sourceUrl": "https://images.squarespace-cdn.com/content/v1/5738b9abab48de6e3b53189b/d2daae0c-81bc-43aa-81b5-54a1cd624dc4/COLIN+FREDERICK+NEW+new+FLYER.jpg",
+      "note": "Cropped from the studio's class flyer for this teacher."
+    },
+    {
+      "file": "cds-poe.jpg",
+      "teacher": "Poe",
+      "studio": "cds",
+      "sourcePage": "https://citydancesf.com/instructors",
+      "sourceUrl": "https://images.squarespace-cdn.com/content/v1/5738b9abab48de6e3b53189b/41cac531-5268-4552-a1ab-91c23624ad34/SILA+POE+FOR+2025+TUESDAYS.jpg",
+      "note": "Cropped from the studio's class flyer for this teacher."
+    },
+    {
+      "file": "cds-eddie.jpg",
+      "teacher": "Eddie",
+      "studio": "cds",
+      "sourcePage": "https://citydancesf.com/instructors",
+      "sourceUrl": "https://images.squarespace-cdn.com/content/v1/5738b9abab48de6e3b53189b/53041ead-bfaa-4fa9-b346-759d9c572e02/EDDIE+MINA+TUESDAY+NIGHT+FLYER.jpg",
+      "note": "Cropped from the studio's class flyer for this teacher."
+    },
+    {
+      "file": "cds-switchvilla.jpg",
+      "teacher": "Switchvilla",
+      "studio": "cds",
+      "sourcePage": "https://citydancesf.com/instructors",
+      "sourceUrl": "https://images.squarespace-cdn.com/content/v1/5738b9abab48de6e3b53189b/248ead46-f9f1-41f4-b78a-5da20791c7ff/switchvilla+fixed+flyer.jpg",
+      "note": "Cropped from the studio's class flyer for this teacher."
+    },
+    {
+      "file": "cds-alice.jpg",
+      "teacher": "Alice",
+      "studio": "cds",
+      "sourcePage": "https://citydancesf.com/instructors",
+      "sourceUrl": "https://images.squarespace-cdn.com/content/v1/5738b9abab48de6e3b53189b/bc627b27-2472-462b-aaf2-f669f9728480/alice+park+new+flyer.jpg",
+      "note": "Cropped from the studio's class flyer for this teacher."
+    },
+    {
+      "file": "cds-mary.jpg",
+      "teacher": "Mary",
+      "studio": "cds",
+      "sourcePage": "https://citydancesf.com/instructors",
+      "sourceUrl": "https://images.squarespace-cdn.com/content/v1/5738b9abab48de6e3b53189b/de989849-5c42-423d-ab2d-4b73537a1d14/SLOW+INTERMEDIATE.jpg",
+      "note": "Cropped from the studio's class flyer for this teacher."
+    },
+    {
+      "file": "cds-vincent.jpg",
+      "teacher": "Vincent",
+      "studio": "cds",
+      "sourcePage": "https://citydancesf.com/instructors",
+      "sourceUrl": "https://images.squarespace-cdn.com/content/v1/5738b9abab48de6e3b53189b/39d8fdf1-e6d4-4fdc-9d63-3d59bdb4a332/VINCENT+TANTRA+FOR+2025.jpg",
+      "note": "Cropped from the studio's class flyer for this teacher."
+    },
+    {
+      "file": "cds-salim.jpg",
+      "teacher": "Salim",
+      "studio": "cds",
+      "sourcePage": "https://citydancesf.com/instructors",
+      "sourceUrl": "https://images.squarespace-cdn.com/content/v1/5738b9abab48de6e3b53189b/4a548cab-16fc-4495-a713-5d8a850eded5/beginning%2Bchoreo%2Bsalim%2Bflyer.webp",
+      "note": "Cropped from the studio's class flyer for this teacher."
+    },
+    {
+      "file": "cds-peyton.jpg",
+      "teacher": "Peyton",
+      "studio": "cds",
+      "sourcePage": "https://citydancesf.com/instructors",
+      "sourceUrl": "https://images.squarespace-cdn.com/content/v1/5738b9abab48de6e3b53189b/4a3e28d1-5202-4b46-8340-c12178a18875/peyton+crawford+new+class%21.jpg",
+      "note": "Cropped from the studio's class flyer for this teacher."
+    },
+    {
+      "file": "cds-chaz.jpg",
+      "teacher": "Chaz",
+      "studio": "cds",
+      "sourcePage": "https://citydancesf.com/instructors",
+      "sourceUrl": "https://images.squarespace-cdn.com/content/v1/5738b9abab48de6e3b53189b/209a3e17-63d2-46b1-9805-c6d891a60835/CHAZ+NEW+FLYER+25.jpg",
+      "note": "Cropped from the studio's class flyer for this teacher."
+    },
+    {
+      "file": "cds-oche.jpg",
+      "teacher": "Oche",
+      "studio": "cds",
+      "sourcePage": "https://citydancesf.com/instructors",
+      "sourceUrl": "https://images.squarespace-cdn.com/content/v1/5738b9abab48de6e3b53189b/2cca2f8a-6f0c-497e-8519-0704ba56487d/new+new+oche+saturday+flyer.jpg",
+      "note": "Cropped from the studio's class flyer for this teacher."
+    },
+    {
+      "file": "cds-zack.jpg",
+      "teacher": "Zack",
+      "studio": "cds",
+      "sourcePage": "https://citydancesf.com/instructors",
+      "sourceUrl": "https://images.squarespace-cdn.com/content/v1/5738b9abab48de6e3b53189b/b54bd347-755e-41e2-bb1d-f8616f0855e7/ZACK+JOT+NEW+SUNDAY+TIME.jpg",
+      "note": "Cropped from the studio's class flyer for this teacher."
+    },
+    {
+      "file": "cds-jardy.jpg",
+      "teacher": "Jardy",
+      "studio": "cds",
+      "sourcePage": "https://citydancesf.com/instructors",
+      "sourceUrl": "https://images.squarespace-cdn.com/content/v1/5738b9abab48de6e3b53189b/e549408f-2966-4926-aca2-ae89f5b01ddc/jardy+santiago+SUNDAY+NIGHTS+FOR+REAL+.jpg",
+      "note": "Cropped from the studio's class flyer for this teacher."
+    }
+  ]
+}

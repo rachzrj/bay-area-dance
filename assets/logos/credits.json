@@ -1,0 +1,46 @@
+{
+  "note": "Studio logos, downloaded Nov 4, 2026 from each studio's own website. Used only to identify the studio; all marks belong to their owners.",
+  "logos": [
+    {
+      "file": "yr.webp",
+      "studio": "Young Reach",
+      "sourcePage": "https://yr.dance",
+      "sourceUrl": "https://static1.squarespace.com/static/68e063a4c054c230994686e0/t/68e341faac57c96b620df18b/1759724026369/Logo+-+Square.png"
+    },
+    {
+      "file": "cds.webp",
+      "studio": "City Dance Studios",
+      "sourcePage": "https://citydancesf.com",
+      "sourceUrl": "https://images.squarespace-cdn.com/content/v1/5738b9abab48de6e3b53189b/b5ea055a-bd25-4320-874b-01d918df9929/simplest+city+dance+only+black++logo+TRANSPARANCEY+FLATTENED.png"
+    },
+    {
+      "file": "enjoy.png",
+      "studio": "Enjoy Dance Studio",
+      "sourcePage": "https://www.eds.dance",
+      "sourceUrl": "https://static1.squarespace.com/static/5d832fa35356a203eb208436/t/6645006f88d55e357409bfb4/1715798127649/EDS%28Black%29.png",
+      "downloaded": "2026-11-10"
+    },
+    {
+      "file": "itg.png",
+      "studio": "In the Groove Studios",
+      "sourcePage": "https://inthegroovestudios.org/",
+      "sourceUrl": "https://img1.wsimg.com/isteam/ip/e0b1093f-9e4e-46a1-a5c7-d30ea5537344/IMG_6681.PNG",
+      "downloaded": "2026-11-10"
+    },
+    {
+      "file": "fun85.png",
+      "studio": "85Fun Dance Studio",
+      "sourcePage": "https://www.85funstudio.com",
+      "sourceUrl": "https://static1.squarespace.com/static/622c1a83793f5834e8b7d8cf/t/6643f1aaca9f2f5be81c3b3e/1715728810849/85Fun+Studio+New+Logo+White+Alpha.png",
+      "downloaded": "2026-11-10"
+    },
+    {
+      "file": "had.png",
+      "studio": "How About Dance Studio",
+      "sourcePage": "https://www.howaboutdance.com/",
+      "sourceUrl": "https://static.wixstatic.com/media/add404_7cb75ddb99a54821b16afd3edc85196e~mv2.png",
+      "downloaded": "2026-11-10"
+    }
+  ],
+  "_crops": "*-crop.png are trimmed derivatives of the originals in this folder (whitespace removed; YR = mark only, SADC = without tagline, Lines = dancer area) for small tiles."
+}
