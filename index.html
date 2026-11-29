@@ -1201,6 +1201,15 @@ dialog.sheet { border-left-width: 1px; }
 @media (max-width: 480px) { .brand { gap: 6px; } .brand-logo { width: 24px; height: 24px; } }
 /* Phones: week view only (no Week/List switch) */
 @media (max-width: 767px) { .segmented[aria-label="Layout"] { display: none; } }
+/* Header: date + day/night button sit closer, button nudged to the right edge.
+   Phones: the button lives in the filters row, right of "More filters". */
+.header-end { gap: var(--space-1); }
+.header-end .theme-btn { margin-right: -10px; }
+.theme-btn-bar { display: none; }
+@media (max-width: 767px) {
+  .header-end .theme-btn { display: none; }
+  .filters-bar .theme-btn-bar { display: inline-flex; margin-right: auto; }
+}
 </style>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -1249,7 +1258,7 @@ dialog.sheet { border-left-width: 1px; }
       <button class="top-tab" type="button" data-nav="saved">My week <span class="count-pill" data-saved-count hidden>0</span></button>
     </nav>
     <div class="header-end">
-      <p class="header-meta"><strong id="studio-count">6 studios</strong>Schedules checked <span data-checked></span></p>
+      <p class="header-meta"><strong id="studio-count">6 studios</strong>Last update <span data-checked></span></p>
       <button class="icon-btn theme-btn" type="button" id="theme-btn" aria-label="Switch to dark mode">
         <svg class="od-icon i-sun" aria-hidden="true"><use href="#i-sun"/></svg>
         <svg class="od-icon i-moon" aria-hidden="true"><use href="#i-moon"/></svg>
@@ -1269,6 +1278,10 @@ dialog.sheet { border-left-width: 1px; }
           <button class="chip filters-toggle" type="button" id="filters-toggle" aria-expanded="false" aria-controls="filter-groups">
             <svg class="od-icon" aria-hidden="true"><use href="#i-sliders"/></svg>
             <span id="filters-toggle-label">More filters</span>
+          </button>
+          <button class="icon-btn theme-btn theme-btn-bar" type="button" aria-label="Switch to dark mode">
+            <svg class="od-icon i-sun" aria-hidden="true"><use href="#i-sun"/></svg>
+            <svg class="od-icon i-moon" aria-hidden="true"><use href="#i-moon"/></svg>
           </button>
           <button class="text-btn" type="button" data-reset>Clear all</button>
         </div>
@@ -1543,7 +1556,7 @@ dialog.sheet { border-left-width: 1px; }
   function fmtDate(iso) {
     if (!iso) return "";
     var d = new Date(iso + "T12:00:00");
-    return d.toLocaleDateString("en-US", { month: "short", day: "numeric", year: "numeric" });
+    return d.toLocaleDateString("en-US", { month: "numeric", day: "numeric", year: "2-digit" });
   }
   function miniLogo(s) {
     var fallback = '<span hidden>' + esc(initials(s.short)) + "</span>";
@@ -1597,19 +1610,21 @@ dialog.sheet { border-left-width: 1px; }
   };
 
   /* ─── Theme ──────────────────────────────────────────────────── */
-  var themeBtn = $("theme-btn"), darkMQ = window.matchMedia("(prefers-color-scheme: dark)");
+  var themeBtns = document.querySelectorAll(".theme-btn"), darkMQ = window.matchMedia("(prefers-color-scheme: dark)");
   function isDark() { var t = document.documentElement.dataset.theme; return t ? t === "dark" : darkMQ.matches; }
   function syncThemeBtn() {
     var d = isDark();
-    themeBtn.setAttribute("aria-label", d ? "Switch to light mode" : "Switch to dark mode");
-    themeBtn.setAttribute("aria-pressed", String(d));
+    themeBtns.forEach(function (b) {
+      b.setAttribute("aria-label", d ? "Switch to light mode" : "Switch to dark mode");
+      b.setAttribute("aria-pressed", String(d));
+    });
   }
-  themeBtn.addEventListener("click", function () {
+  themeBtns.forEach(function (b) { b.addEventListener("click", function () {
     var next = isDark() ? "light" : "dark";
     document.documentElement.dataset.theme = next;
     try { localStorage.setItem("dropin-theme", next); } catch (e) {}
     syncThemeBtn();
-  });
+  }); });
   if (darkMQ.addEventListener) darkMQ.addEventListener("change", syncThemeBtn);
   syncThemeBtn();
 
