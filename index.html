@@ -1199,6 +1199,8 @@ dialog.sheet { border-left-width: 1px; }
 .brand { flex-direction: row; align-items: center; gap: 8px; }
 .brand-logo { flex: none; width: 30px; height: 30px; fill: var(--accent); }
 @media (max-width: 480px) { .brand { gap: 6px; } .brand-logo { width: 24px; height: 24px; } }
+/* Phones: week view only (no Week/List switch) */
+@media (max-width: 767px) { .segmented[aria-label="Layout"] { display: none; } }
 </style>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -1845,7 +1847,7 @@ dialog.sheet { border-left-width: 1px; }
       el.empty.hidden = true;
       var counts = [0, 0, 0, 0, 0, 0, 0];
       CLASSES.forEach(function (c) { if (matches(c, true)) counts[c.day]++; });
-      el.results.innerHTML = state.layout === "week" ? weekHTML(items, counts)
+      el.results.innerHTML = (state.layout === "week" || mqMobile.matches) ? weekHTML(items, counts)
         : dayTabsHTML(counts, pickedDay(counts)) + listHTML(items, pickedDay(counts));
     }
 
@@ -1911,7 +1913,7 @@ dialog.sheet { border-left-width: 1px; }
     el.savedEmpty.hidden = true;
     el.savedSummary.hidden = true;
     el.savedTools.hidden = false;
-    if (state.savedLayout === "week") {
+    if (state.savedLayout === "week" || mqMobile.matches) {
       var counts = [0, 0, 0, 0, 0, 0, 0];
       items.forEach(function (c) { counts[c.day]++; });
       var picked = state.savedPick;
