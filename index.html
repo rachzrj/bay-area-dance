@@ -7,6 +7,8 @@
 <meta name="description" content="Adult drop-in dance classes from Bay Area studios in one weekly schedule." />
 <meta name="apple-mobile-web-app-title" content="Bay Area Dance" />
 <meta name="application-name" content="Bay Area Dance" />
+<link rel="icon" type="image/svg+xml" href="assets/logo.svg" />
+<link rel="apple-touch-icon" href="assets/apple-touch-icon.png" />
 <script>try{var t=localStorage.getItem("dropin-theme");if(t==='dark'||t==='light')document.documentElement.dataset.theme=t;}catch(e){}</script>
 <style>
 /* OD-LAYOUT-PRIMITIVES v1 — structure only: display, flex/grid, overflow, wrapping, ratio, geometry.
@@ -1193,6 +1195,10 @@ dialog.sheet { border-left-width: 1px; }
 /* Longer brand name: keep it on one line on phones. */
 .brand-mark { white-space: nowrap; }
 @media (max-width: 480px) { .brand-mark { font-size: var(--text-lg); } }
+/* Bloom logo to the left of the site name. */
+.brand { flex-direction: row; align-items: center; gap: 8px; }
+.brand-logo { flex: none; width: 30px; height: 30px; fill: var(--accent); }
+@media (max-width: 480px) { .brand { gap: 6px; } .brand-logo { width: 24px; height: 24px; } }
 </style>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -1233,7 +1239,7 @@ dialog.sheet { border-left-width: 1px; }
 <header class="site-header">
   <div class="container header-row">
     <a class="brand" href="#" data-nav="explore" aria-label="Bay Area Dance — go to Explore">
-      <span class="brand-mark">Bay Area Dance</span>
+      <svg class="brand-logo" viewBox="0 0 100 100" aria-hidden="true" focusable="false"><path d="M45 46C32 42 18 30 20 17C22 4 39 2 46 13C53 24 50 37 45 46Z"/><path d="M54 44C53 30 61 6 78 3C94 1 100 18 91 30C82 42 66 45 54 44Z"/><path d="M58 53C67 45 87 40 95 51C103 63 93 76 80 74C69 72 62 62 58 53Z"/><path d="M51 58C61 62 72 74 68 86C63 99 44 100 37 90C31 78 39 64 51 58Z"/><path d="M42 53C39 65 25 76 13 71C0 65 1 47 13 42C24 38 35 44 42 53Z"/></svg><span class="brand-mark">Bay Area Dance</span>
     </a>
     <nav class="top-tabs" aria-label="Main">
       <button class="top-tab" type="button" data-nav="explore" aria-current="page">Explore</button>
