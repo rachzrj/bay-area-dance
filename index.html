@@ -2643,9 +2643,8 @@ dialog.sheet { border-left-width: 1px; }
     var dismissed = false; try { dismissed = !!localStorage.getItem(TIP_KEY); } catch (e) { /* ignore */ }
     var show = state.view === "saved" && saved.size > 0 && !isStandalone && !dismissed && (isIOS || isAndroid) && !incoming;
     function ic(n) { return '<svg class="od-icon tip-ic" aria-hidden="true"><use href="#' + n + '"/></svg>'; }
-    $("home-tip-text").innerHTML = isIOS
-      ? "In Safari, tap " + ic("i-share") + "<b>Share</b>, then " + ic("i-add-box") + "<b>Add to Home Screen</b> to keep it in its own app."
-      : "In Chrome, tap <b>⋮</b>, then <b>Add to Home screen</b> to keep it in its own app.";
+    $("home-tip-text").innerHTML = "In Chrome, tap <b>⋮</b>, then <b>Add to Home screen</b>; in Safari, tap " +
+      ic("i-share") + "<b>Share</b>, then " + ic("i-add-box") + "<b>Add to Home Screen</b> to keep it in its own app.";
     $("home-tip").hidden = !show;
   }
   $("home-tip-close").addEventListener("click", function () { try { localStorage.setItem(TIP_KEY, "1"); } catch (e) { /* ignore */ } renderHomeTip(); });
