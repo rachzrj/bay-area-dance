@@ -1210,6 +1210,7 @@ dialog.sheet { border-left-width: 1px; }
   .header-end .theme-btn { display: none; }
   .filters-bar .theme-btn-bar { display: inline-flex; margin-right: auto; }
 }
+.tip-ic { --od-icon-size: 1.15em; vertical-align: -0.2em; margin-right: 2px; }
 </style>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -1243,6 +1244,7 @@ dialog.sheet { border-left-width: 1px; }
     <symbol id="i-grid" viewBox="0 0 24 24"><rect x="3" y="4" width="18" height="16" rx="2" fill="none" stroke="currentColor" stroke-width="1.75"/><path d="M3 9h18M9 4v16M15 4v16" fill="none" stroke="currentColor" stroke-width="1.75"/></symbol>
     <symbol id="i-list" viewBox="0 0 24 24"><path d="M8 6h13M8 12h13M8 18h13M3.5 6h.01M3.5 12h.01M3.5 18h.01" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></symbol>
     <symbol id="i-info" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9" fill="none" stroke="currentColor" stroke-width="1.75"/><path d="M12 11v5M12 8h.01" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></symbol>
+    <symbol id="i-add-box" viewBox="0 0 24 24"><rect x="4" y="4" width="16" height="16" rx="4" fill="none" stroke="currentColor" stroke-width="1.75"/><path d="M12 8.5v7M8.5 12h7" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round"/></symbol>
     <symbol id="i-sliders" viewBox="0 0 24 24"><path d="M4 7h10M18 7h2M4 17h4M12 17h8" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round"/><circle cx="16" cy="7" r="2" fill="none" stroke="currentColor" stroke-width="1.75"/><circle cx="10" cy="17" r="2" fill="none" stroke="currentColor" stroke-width="1.75"/></symbol>
   </defs>
 </svg>
@@ -2640,9 +2642,10 @@ dialog.sheet { border-left-width: 1px; }
   function renderHomeTip() {
     var dismissed = false; try { dismissed = !!localStorage.getItem(TIP_KEY); } catch (e) { /* ignore */ }
     var show = state.view === "saved" && saved.size > 0 && !isStandalone && !dismissed && (isIOS || isAndroid) && !incoming;
-    $("home-tip-text").textContent = isIOS
-      ? "Phones can clear a website's saved data after a while. Tap Share, then “Add to Home Screen”, to keep this list in its own app."
-      : "Phones can clear a website's saved data after a while. Open the browser menu (⋮), then “Add to Home screen”, to keep this list in its own app.";
+    function ic(n) { return '<svg class="od-icon tip-ic" aria-hidden="true"><use href="#' + n + '"/></svg>'; }
+    $("home-tip-text").innerHTML = isIOS
+      ? "In Safari, tap " + ic("i-share") + "<b>Share</b>, then " + ic("i-add-box") + "<b>Add to Home Screen</b> to keep it in its own app."
+      : "In Chrome, tap <b>⋮</b>, then <b>Add to Home screen</b> to keep it in its own app.";
     $("home-tip").hidden = !show;
   }
   $("home-tip-close").addEventListener("click", function () { try { localStorage.setItem(TIP_KEY, "1"); } catch (e) { /* ignore */ } renderHomeTip(); });
