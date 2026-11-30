@@ -1211,6 +1211,12 @@ dialog.sheet { border-left-width: 1px; }
   .filters-bar .theme-btn-bar { display: inline-flex; margin-right: auto; }
 }
 .tip-ic { --od-icon-size: 1.15em; vertical-align: -0.2em; margin-right: 2px; }
+/* Touch screens: a finger lifting off (after a tap or scroll) must not leave cards looking hovered. */
+@media (hover: none) {
+  .slot:hover, .ag-row:hover, .row:hover, .t-class:hover { border-color: var(--border); background: var(--bg); }
+  .slot.is-saved:hover, .ag-row.is-saved:hover { border-color: var(--fg); }
+  .row-main:hover .row-title { color: inherit; }
+}
 </style>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
