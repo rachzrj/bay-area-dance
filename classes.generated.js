@@ -6,8 +6,8 @@
  * Format of each class: see the header of data.js.
  */
 window.DANCE_DATA = window.DANCE_DATA || { STUDIOS: [], TEACHER_PHOTOS: {} };
-window.DANCE_DATA.checkedOn = "2026-11-30";
-window.DANCE_DATA.studioCheckedOn = {"cds": "2026-11-30", "enjoy": "2026-11-30", "fun85": "2026-11-30", "had": "2026-11-30", "itg": "2026-11-30", "oos": "2026-11-30", "yr": "2026-11-30"};
+window.DANCE_DATA.checkedOn = "2026-11-29";
+window.DANCE_DATA.studioCheckedOn = {"cds": "2026-11-29", "enjoy": "2026-11-29", "fun85": "2026-11-29", "had": "2026-11-29", "itg": "2026-11-29", "oos": "2026-11-29", "yr": "2026-11-29"};
 window.DANCE_DATA.CLASSES = [
   {"studio": "yr", "day": 0, "start": "18:00", "end": "19:20", "title": "Choreo", "sub": null, "style": "Choreography", "level": "Beg/Int", "teacher": "Larry", "place": "Cupertino studio", "mode": "in-person", "date": "2026-11-30", "bookUrl": "https://www.mindbodyonline.com/explore/fitness/classes/beg-int-choreo-young-reach-dance-studio-bf2f74d8#-2026-11-30"},
   {"studio": "yr", "day": 0, "start": "19:05", "end": "20:25", "title": "Chinese Choreo", "sub": "《莫问归期》", "style": "Choreography", "level": "Beginner", "teacher": "Xinrong", "place": "Cupertino studio", "mode": "in-person", "date": "2026-11-30", "bookUrl": "https://www.mindbodyonline.com/explore/fitness/classes/beg-chinese-choreo-young-reach-dance-studio-bd14a0d9#-2026-11-30"},
