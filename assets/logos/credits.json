@@ -40,6 +40,14 @@
       "sourcePage": "https://www.howaboutdance.com/",
       "sourceUrl": "https://static.wixstatic.com/media/add404_7cb75ddb99a54821b16afd3edc85196e~mv2.png",
       "downloaded": "2026-11-10"
+    },
+    {
+      "file": "oos-crop.png",
+      "studio": "On One Studios",
+      "sourcePage": "https://ononestudios.com/",
+      "sourceUrl": "https://ononestudios.com/wp-content/uploads/2020/11/onone_logo.png",
+      "downloaded": "2026-11-29",
+      "note": "cropped to the two-ring mark"
     }
   ],
   "_crops": "*-crop.png are trimmed derivatives of the originals in this folder (whitespace removed; YR = mark only, SADC = without tagline, Lines = dancer area) for small tiles."

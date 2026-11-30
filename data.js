@@ -138,6 +138,25 @@ window.DANCE_DATA = {
       scheduleNote: "Read daily from the studio's booking page, both studios. Song choreographies change week to week. Buy a pass first, then book the class.",
       color: "#d6336c",
       logo: { src: "assets/logos/had.png", w: 320, h: 173 }
+    },
+    {
+      id: "oos",
+      name: "On One Studios",
+      short: "On One",
+      city: "San Jose",
+      area: "South Bay",
+      address: "422 N Capitol Ave, San Jose",
+      bookUrl: "https://ononestudios.com/",
+      checkoutUrl: "https://clients.mindbodyonline.com/classic/ws?studioid=905514&stype=41&sTG=26&prodId=11581",
+      knownFor: "Hip-hop choreography at every level, grooves and foundations, heels, popping, house and a weekly community class with guest teachers",
+      dropIn: 25,
+      dropInText: "$25 per class ($19 for students with ID, in person)",
+      packs: ["4 classes: $88 (30 days)", "8 classes: $154 (60 days)", "12 classes: $198 (90 days)", "Student 4 classes: $68 (in person, with ID)"],
+      intro: "30% off your first 4-class pack",
+      schedule: "full",
+      scheduleNote: "Read daily from the studio's Mindbody schedule. Most classes are ages 13+, heels is 18+.",
+      color: "#1592b0",
+      logo: { src: "assets/logos/oos-crop.png", w: 315, h: 315 }
     }
   ],
 
