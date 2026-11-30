@@ -1217,6 +1217,8 @@ dialog.sheet { border-left-width: 1px; }
   .slot.is-saved:hover, .ag-row.is-saved:hover { border-color: var(--fg); }
   .row-main:hover .row-title { color: inherit; }
 }
+/* Phones: no hover popup on class cards */
+@media (max-width: 767px), (hover: none) { .peek { display: none !important; } }
 </style>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -2187,7 +2189,7 @@ dialog.sheet { border-left-width: 1px; }
   }
   var PEEK_SEL = ".slot[data-id], .ag-row[data-id], .row-main[data-id]";
   document.addEventListener("pointerover", function (e) {
-    if (!canHover.matches || e.pointerType === "touch") return;
+    if (!canHover.matches || mqMobile.matches || e.pointerType === "touch") return;
     var a = e.target.closest(PEEK_SEL);
     if (!a || a === peekFor) return;
     clearTimeout(peekTimer);
