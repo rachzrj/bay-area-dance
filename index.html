@@ -1211,8 +1211,6 @@ dialog.sheet { border-left-width: 1px; }
   .filters-bar .theme-btn-bar { display: inline-flex; margin-right: auto; }
 }
 .tip-ic { --od-icon-size: 1.15em; vertical-align: -0.2em; margin-right: 2px; }
-.ag-song { display: flex !important; align-items: center; gap: 6px; min-width: 0; }
-.ag-song .od-icon { --od-icon-size: 14px; flex: none; }
 </style>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -1811,7 +1809,7 @@ dialog.sheet { border-left-width: 1px; }
         '<span class="ag-title od-clamp-2">' + esc(c.title) + "</span>" +
         '<span class="ag-studio">' + miniLogo(s) + '<span class="od-truncate">' + esc(s.short + " · " + c.city) + "</span></span>" +
         (mqMobile.matches
-          ? (songOf(c) ? '<span class="ag-meta ag-song">' + icon("i-music") + '<span class="od-truncate">' + esc(songOf(c)) + "</span></span>" : "")
+          ? (songOf(c) ? '<span class="ag-meta od-truncate">Music: ' + esc(songOf(c)) + "</span>" : "")
           : '<span class="ag-meta od-truncate">' + esc((c.level || "Level not listed") + (c.mode === "online" ? " · Online" : "")) + "</span>") +
         whoHTML(c) +
         (saved.has(c.id) ? '<span class="saved-flag">' + icon("i-heart-fill") + "Saved</span>" : "") +
