@@ -1796,6 +1796,9 @@ dialog.sheet { border-left-width: 1px; }
     "</button>";
   }
 
+  // The song a teacher picked, taken from the class subtitle ('Love Me', 《青花瓷》, TWICE – 'TT' · Chorus → TT).
+  var SONG_RE = /《([^》]+)》|(?:^|[\s(–-])['‘“"](.+?)['’”"](?=$|[\s·(,.!])/;
+  function songOf(c) { var m = c.sub && SONG_RE.exec(c.sub); return m ? (m[1] || m[2]).trim() : ""; }
   function agendaRowHTML(c) {
     var s = STUDIO[c.studio];
     return '<button type="button" class="ag-row' + (saved.has(c.id) ? " is-saved" : "") + '" data-id="' + esc(c.id) + '" aria-label="' + esc(fullLabel(c)) + '">' +
@@ -1804,7 +1807,9 @@ dialog.sheet { border-left-width: 1px; }
       '<span class="ag-info">' + levelIcon(c, "ag-lvl") +
         '<span class="ag-title od-clamp-2">' + esc(c.title) + "</span>" +
         '<span class="ag-studio">' + miniLogo(s) + '<span class="od-truncate">' + esc(s.short + " · " + c.city) + "</span></span>" +
-        '<span class="ag-meta od-truncate">' + esc((c.level || "Level not listed") + (c.mode === "online" ? " · Online" : "")) + "</span>" +
+        (mqMobile.matches
+          ? (songOf(c) ? '<span class="ag-meta ag-song od-truncate">♪ ' + esc(songOf(c)) + "</span>" : "")
+          : '<span class="ag-meta od-truncate">' + esc((c.level || "Level not listed") + (c.mode === "online" ? " · Online" : "")) + "</span>") +
         whoHTML(c) +
         (saved.has(c.id) ? '<span class="saved-flag">' + icon("i-heart-fill") + "Saved</span>" : "") +
       "</span>" +
