@@ -2002,7 +2002,7 @@ dialog.sheet { border-left-width: 1px; }
   /* ─── Saved toggle ───────────────────────────────────────────── */
   function toggleSave(id) {
     if (!BY_ID[id]) return;
-    if (saved.has(id)) saved.delete(id); else saved.add(id);
+    if (saved.has(id)) saved.delete(id); else { saved.add(id); track("save-class", "Saved a class"); }
     persist();
     renderCurrent();
     if (el.dialog.open && el.dialog.dataset.classId === id) syncDialogSave(id);
@@ -2695,6 +2695,7 @@ dialog.sheet { border-left-width: 1px; }
   (function readLink() {
     var w; try { w = new URLSearchParams(location.search).get("w"); } catch (e) { return; }
     if (!w) return;
+    track("share-link-open", "Opened a shared link");
     var ids = w.split(".").map(function (k) { return BY_CODE[k]; }).filter(Boolean);
     var fresh = ids.filter(function (id) { return !saved.has(id); });
     var firstVisit = true; try { firstVisit = localStorage.getItem(STORE_KEY) === null; } catch (e) { /* ignore */ }
@@ -2726,6 +2727,7 @@ dialog.sheet { border-left-width: 1px; }
 
   $("share-week").addEventListener("click", function () {
     var url = weekLink(), btn = this;
+    track("share-link-create", "Made a share link");
     if (navigator.share && mqMobile.matches) { navigator.share({ title: "My dance week", url: url }).catch(function () {}); return; }
     function done(ok) {
       el.calNote.textContent = ok ? "Link copied. Open it on another phone or computer, or send it to a friend, to see these classes." : url;
@@ -2753,7 +2755,27 @@ dialog.sheet { border-left-width: 1px; }
   /* ─── Init ───────────────────────────────────────────────────── */
   if (state.view === "saved") go("saved"); else renderExplore();
   renderSavedCount();
+
+  /* ─── Usage counts (GoatCounter: no cookies, nothing personal) ─── */
+  // Page views are counted by count.js itself. These add a few anonymous clicks on top.
+  function track(name, title, tries) {
+    var gc = window.goatcounter;
+    if (gc && gc.count) { try { gc.count({ path: name, title: title || name, event: true }); } catch (e) { /* ignore */ } return; }
+    if ((tries || 0) < 20) setTimeout(function () { track(name, title, (tries || 0) + 1); }, 500);
+  }
+  el.dBook.addEventListener("click", function () {
+    var c = BY_ID[el.dialog.dataset.classId], s = c && STUDIO[c.studio];
+    if (s) track("book-" + c.studio, "Book: " + s.short);
+  });
+  (function () {
+    var VISIT_KEY = "dropin.visit.v1", today = new Date().toDateString(), last = null;
+    try { last = localStorage.getItem(VISIT_KEY); localStorage.setItem(VISIT_KEY, today); } catch (e) { return; }
+    if (last === today) return;                       // count each phone/computer at most once a day
+    track(last ? "visitor-returning" : "visitor-new", last ? "Came back (visited before)" : "First visit");
+    if (isStandalone) track("open-from-home-screen", "Opened from the home-screen icon");
+  })();
 })();
 </script>
+<script data-goatcounter="https://bayareadance.goatcounter.com/count" async src="https://gc.zgo.at/count.js"></script>
 </body>
 </html>
