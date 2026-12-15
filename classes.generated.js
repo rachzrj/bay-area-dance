@@ -7,7 +7,7 @@
  */
 window.DANCE_DATA = window.DANCE_DATA || { STUDIOS: [], TEACHER_PHOTOS: {} };
 window.DANCE_DATA.checkedOn = "2026-12-15";
-window.DANCE_DATA.checkedAt = "2026-12-15T03:57";
+window.DANCE_DATA.checkedAt = "2026-12-15T08:42";
 window.DANCE_DATA.studioCheckedOn = {"cds": "2026-12-15", "enjoy": "2026-12-15", "fun85": "2026-12-15", "had": "2026-12-15", "itg": "2026-12-15", "oos": "2026-12-15", "yr": "2026-12-15"};
 window.DANCE_DATA.CLASSES = [
   {"studio": "yr", "day": 0, "start": "18:00", "end": "19:20", "title": "Choreo", "sub": null, "style": "Choreography", "level": "Beg/Int", "teacher": "Larry", "place": "Cupertino studio", "mode": "in-person", "date": "2026-12-21", "bookUrl": "https://www.mindbodyonline.com/explore/fitness/classes/beg-int-choreo-young-reach-dance-studio-bf2f74d8#-2026-12-21"},
