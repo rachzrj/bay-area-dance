@@ -7,7 +7,7 @@
  */
 window.DANCE_DATA = window.DANCE_DATA || { STUDIOS: [], TEACHER_PHOTOS: {} };
 window.DANCE_DATA.checkedOn = "2026-12-24";
-window.DANCE_DATA.checkedAt = "2026-12-24T12:31";
+window.DANCE_DATA.checkedAt = "2026-12-24T15:25";
 window.DANCE_DATA.studioCheckedOn = {"cds": "2026-12-24", "enjoy": "2026-12-24", "fun85": "2026-12-24", "had": "2026-12-24", "itg": "2026-12-24", "oos": "2026-12-24", "yr": "2026-12-24"};
 window.DANCE_DATA.CLASSES = [
   {"studio": "yr", "day": 0, "start": "19:25", "end": "20:45", "title": "Jazz Funk", "sub": null, "style": "Jazz Funk", "level": "Beg/Int", "teacher": "Jackson", "place": "Cupertino studio", "mode": "in-person", "date": "2026-12-28", "bookUrl": "https://www.mindbodyonline.com/explore/fitness/classes/beg-int-jazzfunk-young-reach-dance-studio#-2026-12-28"},
